@@ -1,0 +1,8 @@
+services:
+  - type: workflow
+    name: research-agent-workflow
+    runtime: node
+    repo: https://github.com/nhlaalhdede/render-research-agent-workflow
+    branch: main
+    buildCommand: npm install
+    startCommand: npm run workflows:start
